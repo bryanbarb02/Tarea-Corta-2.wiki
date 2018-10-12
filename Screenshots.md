@@ -1,0 +1,1 @@
+![](https://github.com/bryanbarb02/Tarea-Corta-2/blob/master/screenshot%20(1).png) ![](https://github.com/bryanbarb02/Tarea-Corta-2/blob/master/screenshot%20(2).png)
